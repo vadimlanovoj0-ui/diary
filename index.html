@@ -39,7 +39,7 @@ footer{text-align:center;color:var(--mute);padding:24px}
 <p>Простые записи и дела на каждый день</p>
 <div class="btns">
 <a class="btn" id="win" href="diary.exe" download>Скачать для Windows</a>
-<a class="btn alt" id="apk" href="diary.apk" download hidden>Скачать для Android</a>
+<a class="btn alt" href="https://github.com/c0rel5/diary-mobile">Мобильная версия</a>
 <a class="btn alt" href="https://github.com/vadimlanovoj0-ui/diary" target="_blank" rel="noopener">Репозиторий на GitHub</a>
 </div>
 <p id="note" role="status" hidden>Скачивание началось. Исходная страница проекта: <a href="https://github.com/vadimlanovoj0-ui/diary" target="_blank" rel="noopener">github.com/vadimlanovoj0-ui/diary</a></p>
@@ -49,6 +49,6 @@ footer{text-align:center;color:var(--mute);padding:24px}
 <footer>© 2026 Mr azuki · corei5<br>Версия 1.1<br>Версии для Windows нужен браузер, лучше Microsoft Edge.</footer>
 </main>
 <script>document.getElementById("win").addEventListener("click",()=>{document.getElementById("note").hidden=false});
-fetch("diary.apk",{method:"HEAD"}).then(r=>{if(r.ok)document.getElementById("apk").hidden=false})</script>
+</script>
 </body>
 </html>

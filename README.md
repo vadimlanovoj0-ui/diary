@@ -10,7 +10,7 @@
 [![Downloads](https://img.shields.io/github/downloads/vadimlanovoj0-ui/diary/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=6750A4)](../../releases)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
 
-[Скачать](../../releases/latest/download/diary.exe) · [Сайт](https://vadimlanovoj0-ui.github.io/diary/) · [Сообщить об ошибке](../../issues)
+[Скачать](../../releases/latest/download/diary.exe) · [Мобильная версия](https://github.com/c0rel5/diary-mobile) · [Сайт](https://vadimlanovoj0-ui.github.io/diary/) · [Сообщить об ошибке](../../issues)
 
 </div>
 
