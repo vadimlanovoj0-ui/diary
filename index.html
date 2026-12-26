@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ежедневник — скачать</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap">
+<style>
+:root{--bg:#fef7ff;--ink:#1d1b20;--mute:#49454f;--p:#6750a4;--onp:#fff;--pc:#eaddff;--onpc:#21005d;--tc:#ffd8e4;--ontc:#31111d;--c:#f3edf7;--spring:cubic-bezier(.34,1.56,.64,1)}
+@media(prefers-color-scheme:dark){:root{--bg:#141218;--ink:#e6e0e9;--mute:#cac4d0;--p:#d0bcff;--onp:#381e72;--pc:#4f378b;--onpc:#eaddff;--tc:#633b48;--ontc:#ffd8e4;--c:#211f26}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Roboto Flex",system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:16px}
+section{border-radius:48px;padding:48px clamp(20px,5vw,56px);margin-bottom:12px;background:var(--c)}
+.hero{background:var(--pc);color:var(--onpc);position:relative;overflow:hidden}
+h1{font-size:clamp(3rem,11vw,7.5rem);line-height:.95;margin:0;font-weight:900;font-stretch:125%;letter-spacing:-.03em;overflow-wrap:anywhere;position:relative}
+h2{font-size:clamp(2rem,6vw,3.25rem);margin:0 0 24px;font-weight:850;font-stretch:115%}
+.hero p{font-size:1.35rem;max-width:30ch;position:relative}
+.shape{position:absolute;right:-60px;top:-60px;width:260px;aspect-ratio:1;background:var(--tc);clip-path:polygon(50% 0,61% 10%,75% 7%,79% 21%,93% 25%,90% 39%,100% 50%,90% 61%,93% 75%,79% 79%,75% 93%,61% 90%,50% 100%,39% 90%,25% 93%,21% 79%,7% 75%,10% 61%,0 50%,10% 39%,7% 25%,21% 21%,25% 7%,39% 10%);animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px;position:relative}
+.btn{padding:22px 34px;border-radius:40px;background:var(--p);color:var(--onp);font-weight:750;font-size:1.15rem;text-decoration:none;transition:border-radius .4s var(--spring),transform .4s var(--spring)}
+.btn:hover,.btn:focus-visible{border-radius:14px;transform:scale(1.04)}
+.btn.alt{background:var(--tc);color:var(--ontc)}
+img{display:block;width:100%;border-radius:32px;transition:border-radius .5s var(--spring),transform .5s var(--spring)}
+img:hover{border-radius:56px;transform:scale(1.015)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px}
+.phones{display:flex;justify-content:center;gap:16px}.phones img{width:min(48%,300px)}
+.tone{background:var(--tc);color:var(--ontc)}
+footer{text-align:center;color:var(--mute);padding:24px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero"><div class="shape"></div>
+<h1>Ежедневник</h1>
+<p>Простые записи и дела на каждый день</p>
+<div class="btns">
+<a class="btn" href="diary.exe" download>Скачать для Windows</a>
+<a class="btn alt" id="apk" href="diary.apk" download hidden>Скачать для Android</a>
+</div>
+</section>
+<section><h2>На компьютере</h2><div class="grid"><img src="pc.png" alt="Записи на компьютере"><img src="pc-about.png" alt="О программе"></div></section>
+<section class="tone"><h2>На телефоне</h2><div class="phones"><img src="phone.png" alt="Записи на телефоне"><img src="phone-about.png" alt="О программе на телефоне"></div></section>
+<footer>© 2026 Mr azuki · corei5<br>Версии для Windows нужен браузер, лучше Microsoft Edge.</footer>
+</main>
+<script>fetch("diary.apk",{method:"HEAD"}).then(r=>{if(r.ok)document.getElementById("apk").hidden=false})</script>
+</body>
+</html>
